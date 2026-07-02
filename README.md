@@ -2,6 +2,13 @@
 
 FastAPI service for the SHL AI Intern take-home assignment.
 
+## Live Deployment
+
+- Base URL: https://shl-ai-owqs.onrender.com
+- Health check: https://shl-ai-owqs.onrender.com/health
+- API docs: https://shl-ai-owqs.onrender.com/docs
+
+
 ## API
 
 - `GET /health` returns `{"status": "ok"}`.
